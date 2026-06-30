@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5e0006/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5e0006/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上靈寶淨明玉真樞真經
+  date: '2015-08-29 02:06:43.063671'
+  source:
+    repository: kanripo
+    path: KR5e0006
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5e0006_000-HFL.yaml, hash: 'sha256:7b319f51a512a65a3435fbf29db799e938c81f1fc88441979bcc565a99049142'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5e0006_000-HFL.markers.yaml, hash: 'sha256:60d276753320e93966ed534698d9fa74a642fe21dde142a85a2f30d622db56b6'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5e0006_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 627
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f913f7cccc1a75e7b9565408da77d88acf1d21fa52d49eb65a8f8d3349923891
